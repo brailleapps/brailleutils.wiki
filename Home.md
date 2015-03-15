@@ -15,7 +15,7 @@ The package is written in Java and contains basic user interfaces for common ope
   * Split/merge PEF-files
 
 ## Supported Embossers ##
-The package currently supports a majority of available embossers, including popular [Index](http://www.indexbraille.com/) and [Braillo](http://www.braillo.com/) embossers. For details, see the complete list of [supported embossers](SupportedEmbossers.md). Note that some embossers are untested, because they are unavailable to us.
+The package currently supports a majority of available embossers, including popular [Index](http://www.indexbraille.com/) and [Braillo](http://www.braillo.com/) embossers. For details, see the complete list of [supported embossers](SupportedEmbossers). Note that some embossers are untested, because they are unavailable to us.
 
 ## About PEF ##
 [PEF](http://pef-format.org) is an emerging file format for representing braille books accurately and unambiguously in digital form. Using PEF ensures that the contents of the file is embossed correctly. _No braille knowledge is ever required from the operator_.
@@ -37,7 +37,7 @@ Braille Utils 1.2 has been released, featuring many new embossers as well as oth
 ## System Requirements ##
 Java 1.5 or later.
 
-If you are a developer you may be interested in the [Developer's Guide](DevelopersGuide.md).
+If you are a developer you may be interested in the [Developer's Guide](DevelopersGuide).
 
 # Related Systems Overview #
 ![https://docs.google.com/drawings/pub?id=1QoXC4R7sVz0zGCYv5ueRgyCKg6OkTsg0NROhkKMToGo&w=1031&h=432&dummy=.jpg](https://docs.google.com/drawings/pub?id=1QoXC4R7sVz0zGCYv5ueRgyCKg6OkTsg0NROhkKMToGo&w=1031&h=432&dummy=.jpg)
