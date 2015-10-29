@@ -7,7 +7,7 @@ The software should be:
   * Informative enough to build user friendly user interfaces on
   * Runnable as a Jar-file
 
-Code written for this project must work under Java 1.6.
+Code written for this project must work under Java 7.
 
 ## XSLT and XPath ##
 Some operations are best handled using XSLT and XPath. Where these technologies have been used, only the versions directly supported by Java has been used, i.e.
