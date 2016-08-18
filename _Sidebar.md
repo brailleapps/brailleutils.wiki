@@ -4,5 +4,4 @@ Organization wide instructions are moving to: [[wiki project|https://github.com/
     * [[Why Use PEF|WhyUsePef]]
   * [[Repository Layout|RepositoryLayout]]
   * [[Jar Plugins|JarPlugins]]
-  * [[Version Numbering|VersionNumbering]]
   * [[Unicode Braille Patterns|UnicodeBraillePatterns]]
