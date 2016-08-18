@@ -2,7 +2,6 @@
   * [[Design|BrailleUtilsDesign]]
     * [[Why Use PEF|WhyUsePef]]
   * [[Building and Running|DevelopmentPhases]]
-  * [[Javadoc|Javadoc]]
   * [[Repository Layout|RepositoryLayout]]
   * [[Jar Plugins|JarPlugins]]
   * [[Version Numbering|VersionNumbering]]
