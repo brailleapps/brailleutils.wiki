@@ -1,7 +1,7 @@
+Organization wide instructions are moving to: [[wiki project|https://github.com/brailleapps/wiki/wiki/]]
 * [[Developer's Guide|DevelopersGuide]]
   * [[Design|BrailleUtilsDesign]]
     * [[Why Use PEF|WhyUsePef]]
-  * [[Building and Running|DevelopmentPhases]]
   * [[Repository Layout|RepositoryLayout]]
   * [[Jar Plugins|JarPlugins]]
   * [[Version Numbering|VersionNumbering]]
