@@ -3,4 +3,3 @@ Organization wide instructions are moving to: [[wiki project|https://github.com/
   * [[Design|BrailleUtilsDesign]]
   * [[Repository Layout|RepositoryLayout]]
   * [[Jar Plugins|JarPlugins]]
-  * [[Unicode Braille Patterns|UnicodeBraillePatterns]]
