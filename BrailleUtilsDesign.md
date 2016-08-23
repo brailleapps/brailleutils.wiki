@@ -27,10 +27,3 @@ The goal to avoid using additional libraries if possible has been successful, ex
 To run unit tests using Ant, "junit-4.4.jar" must be in the class path.
 
 _If validation is not needed, no jar-files have to be included in the distribution._
-
-## Factory Classes ##
-The classes in the org.daisy.factory package provides the foundation for the interfaces used elsewhere in the software to discover and create objects. At the top level is the `Provider` interface. Its sole purpose is to provide a collection of factories. The factories implement the `Factory` interface.
-
-_Note that the objects created using a `Factory` implementation are not controlled by these interfaces._
-
-Different factories creating the same type of objects can be combined in a `FactoryCatalog`. The catalog can then be used to extract a list of all factories that can be used to create a specific type of objects.
