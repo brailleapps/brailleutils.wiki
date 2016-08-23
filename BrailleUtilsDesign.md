@@ -28,11 +28,6 @@ To run unit tests using Ant, "junit-4.4.jar" must be in the class path.
 
 _If validation is not needed, no jar-files have to be included in the distribution._
 
-## Services API ##
-Java Services API is used for discovering implementations at runtime. The reason for using this technology instead of, for example, OSGi, is because the Services API is part of the JRE.
-
-All services that an implementation wants to provide as Java services must be published in the `META-INF/services` folder. That folder should contain one file for each interface having implementations that should be provided as Java services. The file name must equal the interface's canonical name. The contents of each file should be a list of canonical names of classes implementing the interface indicated by the file name.
-
 ## Factory Classes ##
 The classes in the org.daisy.factory package provides the foundation for the interfaces used elsewhere in the software to discover and create objects. At the top level is the `Provider` interface. Its sole purpose is to provide a collection of factories. The factories implement the `Factory` interface.
 
