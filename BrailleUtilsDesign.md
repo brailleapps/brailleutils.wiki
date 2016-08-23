@@ -33,22 +33,6 @@ Java Services API is used for discovering implementations at runtime. The reason
 
 All services that an implementation wants to provide as Java services must be published in the `META-INF/services` folder. That folder should contain one file for each interface having implementations that should be provided as Java services. The file name must equal the interface's canonical name. The contents of each file should be a list of canonical names of classes implementing the interface indicated by the file name.
 
-### Services Implementations ###
-The following interfaces have been constructed so that they can be discovered as Java services:
-
-  * org.daisy.braille.embosser.EmbosserProvider
-  * org.daisy.braille.embosser.EmbosserCatalog
-  * org.daisy.braille.table.TableProvider
-  * org.daisy.braille.table.TableCatalog
-  * org.daisy.paper.PaperProvider
-  * org.daisy.paper.PaperCatalog
-  * org.daisy.validator.Validator
-
-All of these _may_ be discovered by the Services API. However, in most cases, one of the following interfaces will provide a starting point for a developer who wishes to add functionality to the software:
-  * org.daisy.braille.embosser.EmbosserProvider
-  * org.daisy.braille.table.TableProvider
-  * org.daisy.paper.PaperProvider
-
 ## Factory Classes ##
 The classes in the org.daisy.factory package provides the foundation for the interfaces used elsewhere in the software to discover and create objects. At the top level is the `Provider` interface. Its sole purpose is to provide a collection of factories. The factories implement the `Factory` interface.
 
